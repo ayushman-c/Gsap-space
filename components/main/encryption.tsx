@@ -7,11 +7,11 @@ import { slideInFromTop } from "@/lib/motion";
 
 export const Encryption = () => {
   return (
-    <div className="flex flex-row relative items-center justify-center min-h-screen w-full h-full -z-20">
+    <div className="flex flex-row relative items-center justify-center min-h-screen w-full h-full -z-20 fade-up">
       <div className="absolute w-auto h-auto top-0 z-[5]">
         <motion.div
           variants={slideInFromTop}
-          className="text-[40px] font-medium text-center text-gray-200"
+          className="text-[40px] font-medium text-center text-gray-100 heading-font"
         >
           Performance{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
@@ -28,14 +28,14 @@ export const Encryption = () => {
             alt="Lock top"
             width={50}
             height={50}
-            className="translate-y-5 transition-all duration-200 group-hover:translate-y-11"
+            className="translate-y-5 transition-all duration-200 group-hover:translate-y-11 drop-shadow-[0_0_20px_rgba(148,127,255,0.4)]"
           />
           <Image
             src="/lock-main.png"
             alt="Lock main"
             width={70}
             height={70}
-            className="z-10"
+            className="z-10 drop-shadow-[0_0_28px_rgba(92,225,255,0.24)]"
           />
         </div>
 
@@ -45,7 +45,7 @@ export const Encryption = () => {
       </div>
 
       <div className="absolute z-[20] bottom-[10px] px-[5px]">
-        <div className="cursive text-[20px] font-medium text-center text-gray-300">
+        <div className="text-[20px] font-medium text-center text-gray-300 tracking-wide desc-font">
           Secure your data with end-to-end encryption.
         </div>
       </div>
